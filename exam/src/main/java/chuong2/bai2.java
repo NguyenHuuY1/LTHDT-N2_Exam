@@ -1,11 +1,39 @@
 package chuong2;
 
+import java.util.Scanner;
+
 public class bai2 {
-    void inRaManHinh() {
-        System.out.println("Im nao cau be!!!!");
+    static class Employee {
+        Scanner sc = new Scanner(System.in);
+        int CCCD;
+        String hoTen;
+        public Employee(){
+            this.hoTen="null";
+            this.CCCD=0;
+        }
+
+        public Employee(int CCCD,String hoTen) {
+            this.CCCD = CCCD;
+            this.hoTen = hoTen;
+        }
+
+         void nhap() {
+            System.out.println("Nhap Ho Ten:");
+            hoTen = sc.nextLine();
+            System.out.println("Nhap CCCD:");
+            CCCD = sc.nextInt();
+        }
+
+         void xuat() {
+            System.out.println("Ho Ten:" + hoTen);
+            System.out.println("So CCCD:"+CCCD);
+        }
+
     }
+
     public static void main(String[] args) {
-        bai2 sv2 = new bai2();
-        sv2.inRaManHinh();
+        Employee e = new Employee();
+        e.nhap();
+        e.xuat();
     }
 }
